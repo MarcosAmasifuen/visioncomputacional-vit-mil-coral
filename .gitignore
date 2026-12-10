@@ -1,0 +1,30 @@
+# Entorno virtual y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# IDE (PyCharm / VS Code)
+.idea/
+.vscode/
+*.iml
+
+# Datos crudos, fotogramas extraídos y cachés de embeddings (.pt)
+data/raw/
+data/processed/
+data/processed_16f/
+data/processed_16f_384/
+data/*.pt
+data/*.npy
+
+# Checkpoints y bundles pesados (se recomienda distribuir vía GitHub Releases)
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Archivos temporales y del sistema
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
